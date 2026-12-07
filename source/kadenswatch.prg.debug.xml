@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc" id="1" lineNum="10" parent="globals/TargetDelegate" pc="268435457" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="2" lineNum="183" parent="globals" pc="268435469" symbol="getApp"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="2" lineNum="184" parent="globals" pc="268435479" symbol="getApp"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="3" lineNum="10" parent="globals/TargetView" pc="268435490" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/gen/006-B4426-00/source/Rez.mcgen" id="4" lineNum="694" parent="globals/Rez" pc="268435502" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="5" lineNum="163" parent="globals/TransmitListener" pc="268435522" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="6" lineNum="23" parent="globals/KadensApp" pc="268435534" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc" id="7" lineNum="28" parent="globals/TargetDelegate" pc="268435546" symbol="onSwipe"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc" id="7" lineNum="29" parent="globals/TargetDelegate" pc="268435548" symbol="onSwipe"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc" id="8" lineNum="12" parent="globals/TargetDelegate" pc="268435550" symbol="initialize"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc" id="8" lineNum="13" parent="globals/TargetDelegate" pc="268435552" symbol="initialize"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc" id="9" lineNum="22" parent="globals/TargetDelegate" pc="268435565" symbol="onTap"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc" id="9" lineNum="23" parent="globals/TargetDelegate" pc="268435567" symbol="onTap"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc" id="10" lineNum="16" parent="globals/TargetDelegate" pc="268435569" symbol="onSelect"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc" id="10" lineNum="17" parent="globals/TargetDelegate" pc="268435571" symbol="onSelect"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc" id="10" lineNum="18" parent="globals/TargetDelegate" pc="268435584" symbol="onSelect"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="11" lineNum="74" parent="globals/TargetView" pc="268435586" symbol="&lt;globals/TargetView/&lt;&gt;paragraph&gt;"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="11" lineNum="75" parent="globals/TargetView" pc="268435589" symbol="&lt;globals/TargetView/&lt;&gt;paragraph&gt;"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="11" lineNum="76" parent="globals/TargetView" pc="268435598" symbol="&lt;globals/TargetView/&lt;&gt;paragraph&gt;"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="11" lineNum="77" parent="globals/TargetView" pc="268435611" symbol="&lt;globals/TargetView/&lt;&gt;paragraph&gt;"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="11" lineNum="78" parent="globals/TargetView" pc="268435649" symbol="&lt;globals/TargetView/&lt;&gt;paragraph&gt;"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="12" lineNum="21" parent="globals/TargetView" pc="268435673" symbol="onLayout"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="12" lineNum="22" parent="globals/TargetView" pc="268435675" symbol="onLayout"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="12" lineNum="23" parent="globals/TargetView" pc="268435713" symbol="onLayout"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="12" lineNum="24" parent="globals/TargetView" pc="268435751" symbol="onLayout"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="12" lineNum="25" parent="globals/TargetView" pc="268435789" symbol="onLayout"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="13" lineNum="17" parent="globals/TargetView" pc="268435828" symbol="initialize"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="13" lineNum="18" parent="globals/TargetView" pc="268435830" symbol="initialize"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="28" parent="globals/TargetView" pc="268435843" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="29" parent="globals/TargetView" pc="268435846" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="30" parent="globals/TargetView" pc="268435862" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="32" parent="globals/TargetView" pc="268435870" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="33" parent="globals/TargetView" pc="268435878" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="34" parent="globals/TargetView" pc="268435887" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="35" parent="globals/TargetView" pc="268435896" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="37" parent="globals/TargetView" pc="268435904" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="38" parent="globals/TargetView" pc="268435910" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="39" parent="globals/TargetView" pc="268435952" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="42" parent="globals/TargetView" pc="268435953" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="43" parent="globals/TargetView" pc="268435963" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="44" parent="globals/TargetView" pc="268435978" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="45" parent="globals/TargetView" pc="268435995" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="48" parent="globals/TargetView" pc="268436023" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="49" parent="globals/TargetView" pc="268436033" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="50" parent="globals/TargetView" pc="268436048" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="51" parent="globals/TargetView" pc="268436065" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="54" parent="globals/TargetView" pc="268436090" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="55" parent="globals/TargetView" pc="268436100" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="56" parent="globals/TargetView" pc="268436115" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="57" parent="globals/TargetView" pc="268436132" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="60" parent="globals/TargetView" pc="268436161" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="61" parent="globals/TargetView" pc="268436173" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="62" parent="globals/TargetView" pc="268436190" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="63" parent="globals/TargetView" pc="268436222" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="64" parent="globals/TargetView" pc="268436234" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetView.mc" id="14" lineNum="65" parent="globals/TargetView" pc="268436251" symbol="onUpdate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="15" lineNum="176" parent="globals/TransmitListener" pc="268436283" symbol="onError"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="15" lineNum="177" parent="globals/TransmitListener" pc="268436285" symbol="onError"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="15" lineNum="178" parent="globals/TransmitListener" pc="268436295" symbol="onError"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="17" lineNum="168" parent="globals/TransmitListener" pc="268436316" symbol="initialize"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="17" lineNum="169" parent="globals/TransmitListener" pc="268436318" symbol="initialize"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="17" lineNum="170" parent="globals/TransmitListener" pc="268436330" symbol="initialize"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="72" parent="globals/KadensApp" pc="268436340" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="73" parent="globals/KadensApp" pc="268436343" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="74" parent="globals/KadensApp" pc="268436351" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="75" parent="globals/KadensApp" pc="268436372" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="76" parent="globals/KadensApp" pc="268436388" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="79" parent="globals/KadensApp" pc="268436389" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="80" parent="globals/KadensApp" pc="268436399" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="81" parent="globals/KadensApp" pc="268436415" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="84" parent="globals/KadensApp" pc="268436416" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="85" parent="globals/KadensApp" pc="268436433" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="86" parent="globals/KadensApp" pc="268436442" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="87" parent="globals/KadensApp" pc="268436453" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="88" parent="globals/KadensApp" pc="268436470" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="89" parent="globals/KadensApp" pc="268436478" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="90" parent="globals/KadensApp" pc="268436489" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="91" parent="globals/KadensApp" pc="268436506" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="92" parent="globals/KadensApp" pc="268436516" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="93" parent="globals/KadensApp" pc="268436551" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="96" parent="globals/KadensApp" pc="268436564" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="18" lineNum="99" parent="globals/KadensApp" pc="268436565" symbol="onPhoneMessage"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="19" lineNum="65" parent="globals/KadensApp" pc="268436577" symbol="getInitialView"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="19" lineNum="66" parent="globals/KadensApp" pc="268436579" symbol="getInitialView"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="20" lineNum="144" parent="globals/KadensApp" pc="268436626" symbol="&lt;globals/KadensApp/&lt;&gt;settle&gt;"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="20" lineNum="145" parent="globals/KadensApp" pc="268436629" symbol="&lt;globals/KadensApp/&lt;&gt;settle&gt;"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="20" lineNum="146" parent="globals/KadensApp" pc="268436636" symbol="&lt;globals/KadensApp/&lt;&gt;settle&gt;"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="20" lineNum="147" parent="globals/KadensApp" pc="268436642" symbol="&lt;globals/KadensApp/&lt;&gt;settle&gt;"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="20" lineNum="149" parent="globals/KadensApp" pc="268436651" symbol="&lt;globals/KadensApp/&lt;&gt;settle&gt;"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="20" lineNum="150" parent="globals/KadensApp" pc="268436659" symbol="&lt;globals/KadensApp/&lt;&gt;settle&gt;"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="21" lineNum="50" parent="globals/KadensApp" pc="268436669" symbol="onStart"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="21" lineNum="51" parent="globals/KadensApp" pc="268436671" symbol="onStart"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="21" lineNum="52" parent="globals/KadensApp" pc="268436700" symbol="onStart"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="21" lineNum="55" parent="globals/KadensApp" pc="268436726" symbol="onStart"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="22" lineNum="130" parent="globals/KadensApp" pc="268436765" symbol="onAckTimeout"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="22" lineNum="131" parent="globals/KadensApp" pc="268436767" symbol="onAckTimeout"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="22" lineNum="132" parent="globals/KadensApp" pc="268436778" symbol="onAckTimeout"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="23" lineNum="137" parent="globals/KadensApp" pc="268436790" symbol="transmitFailed"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="23" lineNum="138" parent="globals/KadensApp" pc="268436792" symbol="transmitFailed"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="23" lineNum="139" parent="globals/KadensApp" pc="268436812" symbol="transmitFailed"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="23" lineNum="140" parent="globals/KadensApp" pc="268436823" symbol="transmitFailed"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="24" lineNum="46" parent="globals/KadensApp" pc="268436835" symbol="initialize"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="24" lineNum="47" parent="globals/KadensApp" pc="268436837" symbol="initialize"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="25" lineNum="58" parent="globals/KadensApp" pc="268436850" symbol="onStop"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="25" lineNum="59" parent="globals/KadensApp" pc="268436853" symbol="onStop"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="25" lineNum="60" parent="globals/KadensApp" pc="268436860" symbol="onStop"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="25" lineNum="61" parent="globals/KadensApp" pc="268436866" symbol="onStop"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="26" lineNum="104" parent="globals/KadensApp" pc="268436876" symbol="validate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="26" lineNum="105" parent="globals/KadensApp" pc="268436879" symbol="validate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="26" lineNum="106" parent="globals/KadensApp" pc="268436886" symbol="validate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="26" lineNum="107" parent="globals/KadensApp" pc="268436893" symbol="validate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="26" lineNum="108" parent="globals/KadensApp" pc="268436914" symbol="validate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="26" lineNum="111" parent="globals/KadensApp" pc="268436915" symbol="validate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="26" lineNum="112" parent="globals/KadensApp" pc="268436925" symbol="validate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="26" lineNum="113" parent="globals/KadensApp" pc="268436941" symbol="validate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="26" lineNum="116" parent="globals/KadensApp" pc="268436942" symbol="validate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="26" lineNum="117" parent="globals/KadensApp" pc="268436957" symbol="validate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="26" lineNum="118" parent="globals/KadensApp" pc="268436969" symbol="validate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="26" lineNum="120" parent="globals/KadensApp" pc="268436978" symbol="validate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="26" lineNum="125" parent="globals/KadensApp" pc="268437041" symbol="validate"/>
+        <entry filename="/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/KadensApp.mc" id="26" lineNum="127" parent="globals/KadensApp" pc="268437068" symbol="validate"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry field="true" id="8392269" symbol="status"/>
+        <entry field="true" id="18" symbol="done"/>
+        <entry id="21" method="true" symbol="&lt;globals/KadensApp/&lt;&gt;settle&gt;"/>
+        <entry field="true" id="10" symbol="&lt;globals/TargetView/&lt;&gt;_lost&gt;"/>
+        <entry field="true" id="14" symbol="&lt;globals/TransmitListener/&lt;&gt;_seq&gt;"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="26" symbol="AppName"/>
+        <entry id="4" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="13" method="true" symbol="&lt;globals/TargetView/&lt;&gt;paragraph&gt;"/>
+        <entry field="true" id="30" symbol="Waiting"/>
+        <entry field="true" id="27" symbol="Done"/>
+        <entry field="true" id="15" symbol="&lt;globals/KadensApp/&lt;&gt;_ackTimer&gt;"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry id="7" object="true" symbol="TargetView"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry id="24" method="true" symbol="validate"/>
+        <entry id="23" method="true" symbol="transmitFailed"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="8389275" method="true" symbol="getApp"/>
+        <entry id="8" object="true" symbol="TransmitListener"/>
+        <entry id="8389122" method="true" symbol="onLayout"/>
+        <entry field="true" id="28" symbol="Lost"/>
+        <entry id="8389098" method="true" symbol="onTap"/>
+        <entry field="true" id="16" symbol="&lt;globals/KadensApp/&lt;&gt;_pendingSeq&gt;"/>
+        <entry id="19" method="true" symbol="onAckTimeout"/>
+        <entry id="8388637" module="true" symbol="Communications"/>
+        <entry field="true" id="17" symbol="&lt;globals/KadensApp/&lt;&gt;_seq&gt;"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="8388828" method="true" symbol="onError"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry id="8389619" method="true" symbol="onSelect"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="5" object="true" symbol="KadensApp"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry id="20" method="true" symbol="onPhoneMessage"/>
+        <entry field="true" id="25" symbol="LauncherIcon"/>
+        <entry field="true" id="22" symbol="target"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry field="true" id="9" symbol="&lt;globals/TargetView/&lt;&gt;_done&gt;"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry field="true" id="11" symbol="&lt;globals/TargetView/&lt;&gt;_sending&gt;"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry id="6" object="true" symbol="TargetDelegate"/>
+        <entry field="true" id="29" symbol="Sending"/>
+        <entry id="8388829" method="true" symbol="onComplete"/>
+        <entry id="8388646" module="true" object="true" symbol="Timer"/>
+        <entry field="true" id="12" symbol="&lt;globals/TargetView/&lt;&gt;_waiting&gt;"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+        <entry id="8389101" method="true" symbol="onSwipe"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435549" name="swipeEvent" stackId="1" startPc="268435546"/>
+        <entry arg="true" endPc="268435568" name="clickEvent" stackId="1" startPc="268435565"/>
+        <entry arg="true" endPc="268435672" name="dc" stackId="1" startPc="268435586"/>
+        <entry arg="true" endPc="268435672" name="text" stackId="2" startPc="268435586"/>
+        <entry arg="true" endPc="268435672" name="font" stackId="3" startPc="268435586"/>
+        <entry arg="true" endPc="268435672" name="y" stackId="4" startPc="268435586"/>
+        <entry arg="true" endPc="268435672" name="lines" stackId="5" startPc="268435586"/>
+        <entry endPc="268435671" name="width" stackId="6" startPc="268435589"/>
+        <entry endPc="268435671" name="fontHeight" stackId="7" startPc="268435589"/>
+        <entry endPc="268435671" name="fitted" stackId="8" startPc="268435589"/>
+        <entry arg="true" endPc="268435827" name="dc" stackId="1" startPc="268435673"/>
+        <entry arg="true" endPc="268436282" name="dc" stackId="1" startPc="268435843"/>
+        <entry endPc="268436281" name="app" stackId="2" startPc="268435846"/>
+        <entry endPc="268436281" name="width" stackId="3" startPc="268435846"/>
+        <entry endPc="268436281" name="height" stackId="4" startPc="268435846"/>
+        <entry endPc="268436281" name="target" stackId="5" startPc="268435846"/>
+        <entry endPc="268436281" name="set" stackId="6" startPc="268435846"/>
+        <entry endPc="268436281" name="name" stackId="7" startPc="268435846"/>
+        <entry endPc="268436281" name="detail" stackId="8" startPc="268435846"/>
+        <entry arg="true" endPc="268436339" name="seq" stackId="1" startPc="268436316"/>
+        <entry arg="true" endPc="268436576" name="msg" stackId="1" startPc="268436340"/>
+        <entry endPc="268436575" name="data" stackId="2" startPc="268436343"/>
+        <entry endPc="268436575" name="type" stackId="3" startPc="268436343"/>
+        <entry endPc="268436560" name="seq" stackId="4" startPc="268436506"/>
+        <entry arg="true" endPc="268436668" name="next" stackId="1" startPc="268436626"/>
+        <entry endPc="268436667" name="timer" stackId="2" startPc="268436629"/>
+        <entry arg="true" endPc="268436764" name="state" stackId="1" startPc="268436669"/>
+        <entry arg="true" endPc="268436834" name="seq" stackId="1" startPc="268436790"/>
+        <entry arg="true" endPc="268436875" name="state" stackId="1" startPc="268436850"/>
+        <entry endPc="268436874" name="timer" stackId="2" startPc="268436853"/>
+        <entry endPc="268437078" name="current" stackId="1" startPc="268436879"/>
+        <entry endPc="268437078" name="timer" stackId="2" startPc="268436879"/>
+        <entry endPc="268437078" name="key" stackId="3" startPc="268436879"/>
+    </localVars>
+    <deviceInfo deviceVersion="3d0fb192a2cf01699aefd0f384af3f527e5885bd" partNumber="006-B4426-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Waiting"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Done"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Sending"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Lost"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="49" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/TargetDelegate" offset="134" parentId="globals" symbolId="TargetDelegate" type="class"/>
+        <dataEntry label="globals/TargetView" offset="205" parentId="globals" symbolId="TargetView" type="class"/>
+        <dataEntry label="globals/Rez" offset="312" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/TransmitListener" offset="356" parentId="globals" symbolId="TransmitListener" type="class"/>
+        <dataEntry label="globals/KadensApp" offset="427" parentId="globals" symbolId="KadensApp" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="597" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="632" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435468" name="&lt;init&gt;" parent="TargetDelegate" startPc="268435457">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435489" name="getApp" startPc="268435469">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435501" name="&lt;init&gt;" parent="TargetView" startPc="268435490">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435521" name="&lt;init&gt;" parent="Rez" startPc="268435502">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435533" name="&lt;init&gt;" parent="TransmitListener" startPc="268435522">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435545" name="&lt;init&gt;" parent="KadensApp" startPc="268435534">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435549" name="onSwipe" parent="TargetDelegate" startPc="268435546">
+            <param id="swipeEvent"/>
+            <documentation><![CDATA[<div class="description"> Un glissement vers la droite vaut « retour » sur écran tactile, donc<br/> quitter l'appli. On le consomme : on ne sort que par le bouton bas.<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435564" name="initialize" parent="TargetDelegate" startPc="268435550">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435568" name="onTap" parent="TargetDelegate" startPc="268435565">
+            <param id="clickEvent"/>
+            <documentation><![CDATA[<div class="description"> Rendre `true` consomme le tap : il ne devient pas un `onSelect`.<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435585" name="onSelect" parent="TargetDelegate" startPc="268435569">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268435672" name="&lt;globals/TargetView/&lt;&gt;paragraph&gt;" parent="TargetView" startPc="268435586">
+            <param id="dc"/>
+            <param id="text"/>
+            <param id="font"/>
+            <param id="y"/>
+            <param id="lines"/>
+            <documentation><![CDATA[<div class="description"> Un texte qui peut être long (« Développé couché incliné haltères »),<br/> replié sur `lines` lignes au plus dans la largeur utile d'un écran<br/> rond, tronqué au-delà. La demi-ligne en plus couvre l'interligne :<br/> sans elle, deux lignes pleines ne tiennent pas et le texte est coupé<br/> dès la première.<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435827" name="onLayout" parent="TargetView" startPc="268435673">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435842" name="initialize" parent="TargetView" startPc="268435828">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436282" name="onUpdate" parent="TargetView" startPc="268435843">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436315" name="onError" parent="TransmitListener" startPc="268436283">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onComplete" parent="TransmitListener">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436339" name="initialize" parent="TransmitListener" startPc="268436316">
+            <param id="seq"/>
+            <documentation><![CDATA[<div class="description"> `seq` à zéro pour un message qui n'attend pas d'accusé (`hello`).<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436576" name="onPhoneMessage" parent="KadensApp" startPc="268436340">
+            <param id="msg"/>
+            <documentation><![CDATA[<div class="description"> Un message du téléphone. Tout ce qui n'est pas compris est ignoré :<br/> une version plus récente de l'app mobile ne doit pas faire planter la<br/> montre.<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436625" name="getInitialView" parent="KadensApp" startPc="268436577">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268436668" name="&lt;globals/KadensApp/&lt;&gt;settle&gt;" parent="KadensApp" startPc="268436626">
+            <param id="next"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436764" name="onStart" parent="KadensApp" startPc="268436669">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436789" name="onAckTimeout" parent="KadensApp" startPc="268436765">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436834" name="transmitFailed" parent="KadensApp" startPc="268436790">
+            <param id="seq"/>
+            <documentation><![CDATA[<div class="description"> L'envoi de la validation `seq` a échoué avant même d'atteindre le<br/> téléphone. Inutile d'attendre la fin du délai pour le dire.<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436849" name="initialize" parent="KadensApp" startPc="268436835">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436875" name="onStop" parent="KadensApp" startPc="268436850">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437079" name="validate" parent="KadensApp" startPc="268436876">
+            <documentation><![CDATA[<div class="description"> Le bouton haut. Ne coche rien ici : demande au téléphone de le faire,<br/> pour la cible affichée et pour elle seule (le téléphone vérifie `key`).<br/></div>]]></documentation>
+        </functionEntry>
+    </functions>
+</debugInfo>

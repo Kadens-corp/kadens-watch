@@ -1,0 +1,69 @@
+[ @file = "/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Lang,1,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [WatchUi,2,14,21]; ]
+import Toybox.WatchUi;
+//! Les entrées de la montre pendant une séance.
+//!
+//! Sur la Vivoactive 5 : bouton haut = `onSelect` = valider, bouton bas =
+//! `onBack` = quitter (comportement par défaut, gardé tel quel). L'écran
+//! tactile, lui, ne fait **rien** : une manche ou une serviette qui frôle
+//! l'écran pendant une série ne doit ni valider ni quitter l'appli.
+[ @file = "/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc"; @line = 10; @symbol_classdef = [TargetDelegate,10,6,20]; @symbol_extends<0> = [WatchUi,10,29,36]; @symbol_extends<1> = [BehaviorDelegate,10,37,53]; ]
+class TargetDelegate extends WatchUi.BehaviorDelegate {
+    [ @file = "/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc"; @line = 10; ]
+    <init> {
+    }
+    [ @file = "/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc"; @line = 10; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc"; @line = 12; @symbol_functiondef = [initialize,12,13,23]; ]
+    function initialize() as Void {
+_Users_antonin_p_Workspace_playground_kadens_projects_kadens_watch_source_TargetDelegate_mc_12_26_14_4_start:
+[ "/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc" 13 8 ]
+        symbol [ BehaviorDelegate %tmp.2 13 8 24 ];
+        %tmp.2 = getv ? :BehaviorDelegate;
+        symbol [ initialize %tmp.3 13 25 35 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_Users_antonin_p_Workspace_playground_kadens_projects_kadens_watch_source_TargetDelegate_mc_12_26_14_4_stop:
+    }
+    [ @file = "/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc"; @line = 16; @symbol_functiondef = [onSelect,16,13,21]; @symbol_return<0> = [Boolean,16,27,34]; ]
+    function onSelect() as Boolean {
+_Users_antonin_p_Workspace_playground_kadens_projects_kadens_watch_source_TargetDelegate_mc_16_35_19_4_start:
+[ "/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc" 17 8 ]
+        %tmp.1 = self;
+        symbol [ getApp %tmp.2 17 8 14 ];
+        %tmp.2 = getv function %tmp.1 :getApp;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        symbol [ validate %tmp.4 17 17 25 ];
+        %tmp.4 = getv function %tmp.3 :validate;
+        invoke %tmp.3 %tmp.4();
+[ "/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc" 18 8 ]
+        %tmp.5 = true;
+        ret %tmp.5;
+_Users_antonin_p_Workspace_playground_kadens_projects_kadens_watch_source_TargetDelegate_mc_16_35_19_4_stop:
+    }
+    //! Rendre `true` consomme le tap : il ne devient pas un `onSelect`.
+    [ @file = "/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc"; @line = 22; @symbol_functiondef = [onTap,22,13,18]; @symbol_param<0> = [clickEvent,22,19,29]; @symbol_param<0>_type<0> = [WatchUi,22,33,40]; @symbol_param<0>_type<1> = [ClickEvent,22,41,51]; @symbol_return<0> = [Boolean,22,56,63]; ]
+    function onTap(clickEvent as WatchUi.ClickEvent) as Boolean {
+_Users_antonin_p_Workspace_playground_kadens_projects_kadens_watch_source_TargetDelegate_mc_22_64_24_4_start:
+[ "/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc" 23 8 ]
+        %tmp.1 = true;
+        ret %tmp.1;
+_Users_antonin_p_Workspace_playground_kadens_projects_kadens_watch_source_TargetDelegate_mc_22_64_24_4_stop:
+    }
+    //! Un glissement vers la droite vaut « retour » sur écran tactile, donc
+    //! quitter l'appli. On le consomme : on ne sort que par le bouton bas.
+    [ @file = "/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc"; @line = 28; @symbol_functiondef = [onSwipe,28,13,20]; @symbol_param<0> = [swipeEvent,28,21,31]; @symbol_param<0>_type<0> = [WatchUi,28,35,42]; @symbol_param<0>_type<1> = [SwipeEvent,28,43,53]; @symbol_return<0> = [Boolean,28,58,65]; ]
+    function onSwipe(swipeEvent as WatchUi.SwipeEvent) as Boolean {
+_Users_antonin_p_Workspace_playground_kadens_projects_kadens_watch_source_TargetDelegate_mc_28_66_30_4_start:
+[ "/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc" 29 8 ]
+        %tmp.1 = true;
+        ret %tmp.1;
+_Users_antonin_p_Workspace_playground_kadens_projects_kadens_watch_source_TargetDelegate_mc_28_66_30_4_stop:
+    }
+}
+[ @file = "/Users/antonin.p/Workspace/playground/kadens-projects/kadens-watch/source/TargetDelegate.mc"; @line = 1; ]
+<init> {
+}
