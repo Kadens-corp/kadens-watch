@@ -5,7 +5,7 @@
         Use "Monkey C: Edit Application" from the Visual Studio Code command palette
         to update the application attributes.
     -->
-    <iq:application id="f1a16c9e-cab8-49bd-b0e1-433718ff426a" type="watch-app" name="@Strings.AppName" entry="KadensApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="4.2.0">
+    <iq:application id="f1a16c9e-cab8-49bd-b0e1-433718ff426a" type="watch-app" name="@Strings.AppName" entry="KadensApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="4.2.0" version="1.0.0">
         <!--
             Use the following from the Visual Studio Code comand palette to edit
             the build targets:
@@ -31,7 +31,9 @@
             Use "Monkey C: Edit Languages" from the Visual Studio Code command
             palette to edit your compatible language list.
         -->
-        <iq:languages/>
+        <iq:languages>
+            <iq:language>fre</iq:language>
+        </iq:languages>
         <!--
             Use "Monkey C: Configure Monkey Barrel" from the Visual Studio Code
             command palette to edit the included barrels.
