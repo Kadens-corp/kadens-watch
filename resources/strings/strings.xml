@@ -5,6 +5,21 @@
     <string id="Waiting">Ouvre la séance sur le téléphone</string>
     <!-- Le téléphone a dit `done` : plus rien à cocher, la clôture se fait au téléphone. -->
     <string id="Done">Séance terminée</string>
+    <string id="Rest">Repos</string>
+    <string id="Reps">reps</string>
     <string id="Sending">Envoi...</string>
     <string id="Lost">Non transmis</string>
+
+    <!-- L'activité Garmin : le menu du bouton bas, puis ce qu'elle est devenue. -->
+    <string id="SaveHint">Bouton haut : enregistrer</string>
+    <string id="EndTitle">Activité</string>
+    <string id="Resume">Reprendre</string>
+    <string id="Save">Enregistrer</string>
+    <string id="Discard">Supprimer</string>
+    <string id="DiscardTitle">Supprimer ?</string>
+    <string id="No">Non</string>
+    <string id="Yes">Oui, supprimer</string>
+    <string id="Saved">Activité enregistrée</string>
+    <string id="Discarded">Activité supprimée</string>
+    <string id="Failed">Échec. Bouton haut : réessayer</string>
 </strings>
